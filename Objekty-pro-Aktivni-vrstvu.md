@@ -3,14 +3,14 @@ Zatím se tahá všechno, pište sem co je zbytečné atd. Pak se to najednou im
 
 Souvisí s [issue #4](https://github.com/osmcz/osmcz/issues/4).
 
-# Ikonky
+### Ikonky
 Možno přímo posílat pullrequesty pro soubor https://github.com/osmcz/osmcz/blob/master/js/active-layer.js#L24
 (Tlačítko :pencil2: vpravo nahoře)
 
-# Co nezobrazovat
+### Co nezobrazovat
 - přechody: highway=crossroad
 
-# Další poznámky
+### Další poznámky
 Chce to promyslet v jakých zoomech zobrazovat co:
 např
 - 0-10 pouze města a obce
@@ -21,9 +21,9 @@ např
 
 ~zbycz, 27.2. 12:01: něco si o tom myslím
 
-# Návrh obsahu popupu
+## Návrh obsahu popupu [#76](https://github.com/osmcz/osmcz/issues/76)
 
-## Struktura
+### Struktura
 
 > druh objektu
 > 
@@ -38,7 +38,7 @@ např
 > - textová poznámka (`note`, vídám jí u telefoních budek)
 > - odkaz na původní OSM bod
 
-## Příklady
+### Příklady
 
 > supermarket
 >
