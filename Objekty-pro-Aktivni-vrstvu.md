@@ -81,6 +81,26 @@ min zoom|max zoom|klíč|hodnota|flag
 15|17|amenity|shelter|E
 15|17|amenity|post_box|E
 
+#### Volný čas
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|leisure||I
+15|17|leisure|firepit|E
+15|17|leisure|playground|E
+
+#### Doprava
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|highway|raceway|I
+15|25|highway|services|I
+15|25|highway|speed_camera|I
+16|25|highway|bus_stop|I
+
+
+#### Historie
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|15|historic||I
 
 **TODO:**
 - 0-10 pouze města a obce (dle velikosti), pohoří...
