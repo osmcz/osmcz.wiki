@@ -7,8 +7,17 @@ Souvisí s [issue #4](https://github.com/osmcz/osmcz/issues/4).
 Možno přímo posílat pullrequesty pro soubor https://github.com/osmcz/osmcz/blob/master/js/active-layer.js#L24
 (Tlačítko :pencil2: vpravo nahoře)
 
-### Co nezobrazovat
+### Co loadovat z API (pro @pedro042)
+Nechceme zobrazit opravdu nikdy: (??? k diskusi)
 - přechody: highway=crossroad
+- kolejnice: railway=switch, railway=buffer_stop
+
+Naopak **chceme* loadovat centerpointy plošných objektů (typu školy, kostely,...)
+
+### Co zatím nezobrazovat
+Možná ukázat v expertním režimu
+- lavičky: amenity=bench
+- samotné stromy: natural=tree
 
 ### Další poznámky
 Chce to promyslet v jakých zoomech zobrazovat co:
