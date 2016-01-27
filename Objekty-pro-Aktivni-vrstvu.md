@@ -16,5 +16,6 @@ např
 - 13 přida amenity ..
 
 ---> klidně elaborjte či přidejte komentáře ve stylu
+
 ~zbycz, 27.2. 12:01: něco si o tom myslím
 
