@@ -1,5 +1,5 @@
 Zatím se tahá všechno, pište sem co je zbytečné atd. Pak se to najednou implementuje.
-(Kdkoliv editujte tlačítkem `Edit`)
+(Kdykoliv editujte tlačítkem `Edit`)
 
 Souvisí s [issue #4](https://github.com/osmcz/osmcz/issues/4).
 
@@ -19,13 +19,43 @@ Možná ukázat v expertním režimu
 - lavičky: amenity=bench
 - samotné stromy: natural=tree
 
-### Další poznámky
-Chce to promyslet v jakých zoomech zobrazovat co:
-např
+### Konfigurační tabulka 
+Zadává se minimální a maximální zvětšení, klíč, hodnota a typ záznamu
+
+**Pravidla:**
+* zoom od 8 po 25
+* klíč je povinný
+* prázdná hodnota - platí pro všechny hodnoty klíče
+* neprázdná hodnota - platí pouze pro kombinaci klíč/hodnota
+* typ - zda se má daná kombinace zahrnout (Include) nebo vyloučit (Exclude)
+
+#### Geografie
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+8|15|place|city|I
+9|15|place|town|I
+12|15|place|village|I
+11|25|natural|peak|I
+
+#### Turistika
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+14|25|information||I
+14|25|tourism|viewpoint|I
+14|25|tourism|zoo|I
+14|25|tourism|theme_park|I
+14|25|tourism|museum|I
+14|25|tourism|gallery|I
+15|25|tourism|attraction|I
+18|25|tourism|artwork|I
+
+
+**TODO:**
 - 0-10 pouze města a obce (dle velikosti), pohoří...
 - 11 přidat MHD
 - 13 přida amenity ..
 - 18 přidat lavičky, brány a další detaily
+
 
 ---> klidně elaborjte či přidejte komentáře ve stylu
 
