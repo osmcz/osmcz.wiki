@@ -64,7 +64,22 @@ min zoom|max zoom|klíč|hodnota|flag
 16|25|tourism|caravan_site|I
 16|25|tourism|wilderness_hut|I
 
+#### Obchody
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|shop||I
+15|25|shop|no|E
 
+#### Zařízení
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|amenity||I
+15|17|amenity|bench|E
+15|17|amenity|waste_basket|E
+15|17|amenity|vending_machine|E
+15|17|amenity|shower|E
+15|17|amenity|shelter|E
+15|17|amenity|post_box|E
 
 
 **TODO:**
