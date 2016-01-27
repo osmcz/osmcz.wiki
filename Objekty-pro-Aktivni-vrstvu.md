@@ -47,6 +47,7 @@ např
 > - odkaz na Wikipedii
 > - textová poznámka (`note`, vídám jí u telefoních budek)
 > - odkaz na původní OSM bod
+> - odkaz na editaci / nahlášení chyby
 
 ### Příklady
 
