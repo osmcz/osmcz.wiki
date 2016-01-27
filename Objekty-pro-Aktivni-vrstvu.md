@@ -19,3 +19,51 @@ např
 
 ~zbycz, 27.2. 12:01: něco si o tom myslím
 
+# Návrh obsahu popupu
+
+## Struktura
+
+> druh objektu
+> 
+> **<u>Název objektu</u>**
+> 
+> - otevírací doba
+> - www stránky
+> - kontakty: telefon, email
+> - provozovatel
+> - odkaz na Wikipedii
+> - odkaz na původní OSM bod
+
+## Příklady
+
+> supermarket
+>
+> **<u>Albert</u>**
+> 
+> **WWW** <http://www.albert.cz/>
+>
+> **Tel.** +420 800 402 402
+>
+> **E-mail** info@ahold.cz
+>
+> **Provozovatel** Ahold a.s.
+> 
+> *ID [2261816986](http://www.openstreetmap.org/node/2261816986)*
+
+---
+
+> restaurace
+>
+> **<u>Peter’s Burger</u>**
+>
+> **Otevírací doba** Po-Pá 10:00-22:00;So 11:00-22:00 (*právě otevřeno*)
+> 
+> **WWW** <http://burgerpub.cz/>
+>
+> *ID [2437320833](http://osm.org/node/2437320833)*
+
+---
+
+> pošta
+> 
+> *ID [296781306](http://osm.org/node/296781306)*
