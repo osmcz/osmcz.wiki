@@ -49,6 +49,23 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|tourism|attraction|I
 18|25|tourism|artwork|I
 
+#### Ubytování
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|tourism|alpine_hut|I
+15|25|tourism|apartment|I
+15|25|tourism|hotel|I
+15|25|tourism|motel|I
+16|25|tourism|hostel|I
+16|25|tourism|apartment|I
+16|25|tourism|guest_house|I
+16|25|tourism|chalet|I
+16|25|tourism|camp_site|I
+16|25|tourism|caravan_site|I
+16|25|tourism|wilderness_hut|I
+
+
+
 
 **TODO:**
 - 0-10 pouze města a obce (dle velikosti), pohoří...
