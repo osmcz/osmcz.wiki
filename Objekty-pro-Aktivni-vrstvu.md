@@ -1,6 +1,8 @@
 Zatím se tahá všechno, pište sem co je zbytečné atd. Pak se to najednou implementuje.
 (Kdkoliv editujte tlačítkem `Edit`)
 
+Souvisí s [issue #4](https://github.com/osmcz/osmcz/issues/4).
+
 # Ikonky
 Možno přímo posílat pullrequesty pro soubor https://github.com/osmcz/osmcz/blob/master/js/active-layer.js#L24
 (Tlačítko :pencil2: vpravo nahoře)
