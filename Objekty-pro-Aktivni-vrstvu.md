@@ -102,6 +102,39 @@ min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
 15|15|historic||I
 
+#### Umělé objekty
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|man_made|campanile|I
+15|25|man_made|communications_tower|I
+15|25|man_made|cross|I
+15|25|man_made|monitoring_station|I
+15|25|man_made|observatory|I
+15|25|man_made|tower|I
+15|25|man_made|watermill|I
+18|25|man_made|water_well|I
+15|25|man_made|works|I
+
+#### Pomoc v nouzi
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+18|25|emergency||I
+15|25|emergency|ambulance_station|I
+
+#### Příroda
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+16|25|natural|beach|I
+16|25|natural|water|I
+16|25|natural|spring|I
+16|25|natural|hot_spring|I
+16|25|natural|geyser|I
+16|25|natural|rock|I
+16|25|natural|stone|I
+16|25|natural|cave_entrance|I
+16|25|natural_monument|I
+
+
 **TODO:**
 - 0-10 pouze města a obce (dle velikosti), pohoří...
 - 11 přidat MHD
