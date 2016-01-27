@@ -28,10 +28,12 @@ např
 > **<u>Název objektu</u>**
 > 
 > - otevírací doba
+> - přístupnost pro vozíky (pokud je deklarovaná), asi ikonkou vozíku
 > - www stránky
 > - kontakty: telefon, email
 > - provozovatel
 > - odkaz na Wikipedii
+> - textová poznámka (`note`, vídám jí u telefoních budek)
 > - odkaz na původní OSM bod
 
 ## Příklady
