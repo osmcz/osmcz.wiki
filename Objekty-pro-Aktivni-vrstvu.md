@@ -100,7 +100,7 @@ min zoom|max zoom|klíč|hodnota|flag
 #### Historie
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
-15|15|historic||I
+15|25|historic||I
 
 #### Umělé objekty
 min zoom|max zoom|klíč|hodnota|flag
