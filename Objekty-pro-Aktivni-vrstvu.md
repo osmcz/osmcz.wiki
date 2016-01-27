@@ -132,7 +132,7 @@ min zoom|max zoom|klíč|hodnota|flag
 16|25|natural|rock|I
 16|25|natural|stone|I
 16|25|natural|cave_entrance|I
-16|25|natural_monument|I
+16|25|denotation|natural_monument|I
 
 
 **TODO:**
