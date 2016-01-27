@@ -9,7 +9,7 @@ Možno přímo posílat pullrequesty pro soubor https://github.com/osmcz/osmcz/b
 
 ### Co loadovat z API (pro @pedro042)
 Nechceme zobrazit opravdu nikdy: (??? k diskusi)
-- přechody: highway=crossroad
+- přechody: highway=crossroad, highway=crossing
 - kolejnice: railway=switch, railway=buffer_stop
 
 Naopak **chceme* loadovat centerpointy plošných objektů (typu školy, kostely,...)
@@ -22,9 +22,10 @@ Možná ukázat v expertním režimu
 ### Další poznámky
 Chce to promyslet v jakých zoomech zobrazovat co:
 např
-- 0-10 pouze města a obce
+- 0-10 pouze města a obce (dle velikosti), pohoří...
 - 11 přidat MHD
 - 13 přida amenity ..
+- 18 přidat lavičky, brány a další detaily
 
 ---> klidně elaborjte či přidejte komentáře ve stylu
 
