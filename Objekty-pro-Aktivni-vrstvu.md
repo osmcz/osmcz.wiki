@@ -66,8 +66,8 @@ min zoom|max zoom|klíč|hodnota|flag
 #### Obchody
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
-15|25|shop||I
-15|25|shop|no|E
+17|25|shop||I
+17|25|shop|no|E
 
 #### Zařízení
 min zoom|max zoom|klíč|hodnota|flag
