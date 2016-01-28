@@ -57,7 +57,6 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|tourism|hotel|I
 15|25|tourism|motel|I
 16|25|tourism|hostel|I
-16|25|tourism|apartment|I
 16|25|tourism|guest_house|I
 16|25|tourism|chalet|I
 16|25|tourism|camp_site|I
@@ -73,13 +72,32 @@ min zoom|max zoom|klíč|hodnota|flag
 #### Zařízení
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
-15|25|amenity||I
-15|17|amenity|bench|E
-15|17|amenity|waste_basket|E
-15|17|amenity|vending_machine|E
-15|17|amenity|shower|E
-15|17|amenity|shelter|E
-15|17|amenity|post_box|E
+17|25|amenity||I
+15|25|amenity|college|I
+15|25|amenity|kindergarten|I
+15|25|amenity|library|I
+15|25|amenity|school|I
+15|25|amenity|university|I
+15|25|amenity|restaurant|I
+15|25|amenity|cafe|I
+15|25|amenity|bus_station|I
+15|25|amenity|charging_station|I
+15|25|amenity|fuel|I
+15|25|amenity|atm|I
+15|25|amenity|clinic|I
+15|25|amenity|hospital|I
+15|25|amenity|cinema|I
+15|25|amenity|planetarium|I
+15|25|amenity|theatre|I
+15|25|amenity|courthouse|I
+15|25|amenity|embassy|I
+15|25|amenity|fire_station|I
+15|25|amenity|grave_yard|I
+15|25|amenity|police|I
+15|25|amenity|post_office|I
+15|25|amenity|rescue_station|I
+15|25|amenity|toilets|I
+15|25|amenity|townhall|I
 
 #### Volný čas
 min zoom|max zoom|klíč|hodnota|flag
