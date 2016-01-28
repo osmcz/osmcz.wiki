@@ -106,14 +106,15 @@ min zoom|max zoom|klíč|hodnota|flag
 15|17|leisure|firepit|E
 15|17|leisure|playground|E
 
-#### Doprava
+#### Doprava - TODO
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
 15|25|highway|raceway|I
 15|25|highway|services|I
 15|25|highway|speed_camera|I
 16|25|highway|bus_stop|I
-
+16|25|public_transport|station|I
+17|25|public_transport|platform|I
 
 #### Historie
 min zoom|max zoom|klíč|hodnota|flag
@@ -169,11 +170,23 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|landuse|recreation_ground|I
 15|25|landuse|reservoir|I
 
+#### Obecné tagy
+(pokud nic výše uvedeného nezabere)
+(zařadit i name?)
+
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|website||I
+15|25|contact:website||I
+15|25|wikipedie||I
+15|25|description||I
+15|25|inscription||I
+
+
+
+
 **TODO:**
-- 0-10 pouze města a obce (dle velikosti), pohoří...
 - 11 přidat MHD
-- 13 přida amenity ..
-- 18 přidat lavičky, brány a další detaily
 
 
 ---> klidně elaborjte či přidejte komentáře ve stylu
