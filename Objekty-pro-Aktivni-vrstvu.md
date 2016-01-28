@@ -152,6 +152,22 @@ min zoom|max zoom|klíč|hodnota|flag
 16|25|natural|cave_entrance|I
 16|25|denotation|natural_monument|I
 
+#### Letiště
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|aeroway|aerodrome|I
+15|25|aeroway|heliport|I
+15|25|aeroway|helipad|I
+
+#### Využití krajiny
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|landuse|cemetery|I
+15|25|landuse|commercial|i
+15|25|landuse|farmyard|I
+15|25|landuse|military|I
+15|25|landuse|recreation_ground|I
+15|25|landuse|reservoir|I
 
 **TODO:**
 - 0-10 pouze města a obce (dle velikosti), pohoří...
