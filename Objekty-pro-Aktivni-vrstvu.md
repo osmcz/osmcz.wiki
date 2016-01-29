@@ -41,6 +41,8 @@ min zoom|max zoom|klíč|hodnota|flag
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
 14|25|information||I
+14|17|information|guidepost|E
+14|25|operator|cz:KČT
 14|25|tourism|viewpoint|I
 14|25|tourism|zoo|I
 14|25|tourism|theme_park|I
@@ -66,8 +68,16 @@ min zoom|max zoom|klíč|hodnota|flag
 #### Obchody
 min zoom|max zoom|klíč|hodnota|flag
 --------|--------|----|-------|----
-17|25|shop||I
-17|25|shop|no|E
+18|25|shop||I
+18|25|shop|no|E
+15|25|shop|department_store|I
+15|25|shop|mall|I
+15|25|shop|supermarket|I
+16|25|shop|bakery|I
+16|25|shop|convenience|I
+16|25|shop|general|I
+16|25|shop|kiosk|I
+
 
 #### Zařízení
 min zoom|max zoom|klíč|hodnota|flag
@@ -105,6 +115,8 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|leisure||I
 15|17|leisure|firepit|E
 15|17|leisure|playground|E
+15|19|leisure|common|E
+
 
 #### Doprava - TODO
 min zoom|max zoom|klíč|hodnota|flag
@@ -181,6 +193,7 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|wikipedie||I
 15|25|description||I
 15|25|inscription||I
+18|25|opening_hours||I
 
 
 
