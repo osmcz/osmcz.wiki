@@ -182,8 +182,14 @@ min zoom|max zoom|klíč|hodnota|flag
 15|25|landuse|recreation_ground|I
 15|25|landuse|reservoir|I
 
+#### Armáda
+min zoom|max zoom|klíč|hodnota|flag
+--------|--------|----|-------|----
+15|25|military||I
+
 #### Obecné tagy
 (pokud nic výše uvedeného nezabere)
+
 (zařadit i name?)
 
 min zoom|max zoom|klíč|hodnota|flag
